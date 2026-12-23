@@ -1,0 +1,145 @@
+.switcher {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  width: 348px;
+  height: 56px;
+  margin: 0;
+  padding: 0 6px;
+  background: #111;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.28);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: left;
+  text-transform: none;
+}
+
+.numbers {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.numbers li {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.step,
+.number {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.12s;
+}
+
+.step {
+  width: 36px;
+  height: 40px;
+}
+
+.number {
+  width: 26px;
+  height: 32px;
+  font-variant-numeric: tabular-nums;
+}
+
+.step:hover,
+.number:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.number[aria-current='page'] {
+  background: #fff;
+  color: #111;
+}
+
+.step:focus-visible,
+.number:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.name {
+  box-sizing: border-box;
+  display: block;
+  flex: none;
+  width: 110px;
+  margin: 0 0 0 4px;
+  padding: 0;
+  overflow: hidden;
+  color: #fff;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+
+.count {
+  display: none;
+  margin: 0;
+  padding: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 639px) {
+  .switcher {
+    justify-content: space-between;
+    width: 230px;
+    height: 48px;
+    padding: 0 4px;
+    font-size: 12px;
+  }
+
+  .numbers {
+    display: none;
+  }
+
+  .name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .count {
+    display: inline;
+  }
+}
+
+@media print {
+  .switcher {
+    display: none;
+  }
+}
