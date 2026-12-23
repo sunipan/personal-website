@@ -12,10 +12,10 @@ const jsonLd = {
   '@type': 'Person',
   name: 'Sebi Unipan',
   url: 'https://sebiunipan.com',
-  jobTitle: 'Software Engineer',
+  jobTitle: 'Senior Software Engineer',
   worksFor: {
     '@type': 'Organization',
-    name: 'Rave',
+    name: 'Point',
   },
   alumniOf: {
     '@type': 'CollegeOrUniversity',
@@ -39,6 +39,7 @@ const jsonLd = {
     'Kotlin',
     'Android Development',
     'Node.js',
+    'Ruby on Rails',
     'Full Stack Development',
   ],
 };
